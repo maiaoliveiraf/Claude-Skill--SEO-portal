@@ -58,11 +58,11 @@ Os CTAs do portal não usam mais emoji 👉. Use formato textual:
 |-----------|----------|------------------|------|
 | Problemas com voo | /problemas-com-voo/ | Indenização voo | 35% |
 | Nome negativado | /nome-negativado/ | Indenização negativação | 40% |
-| Direito previdenciário | /direito-previdenciario/ | Restituição INSS | 35% |
+| Direito previdenciário | /direito-previdenciario/ | Restituição INSS | 30% |
 | Planejamento financeiro | /planejamento-financeiro/ | Lead gen | — |
 | Dicas de viagem | /dicas-de-viagem/ | Lead gen/topo | — |
 | Direito do consumidor | /direito-do-consumidor/ | Educativo | — |
-| Corte de serviço essencial | /corte-de-servico/ | Indenização | — |
+| Corte de serviço essencial | /corte-de-servico/ | Antigo serviço da Resolvvi, não atendemos mais | — |
 
 ---
 
